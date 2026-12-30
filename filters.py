@@ -52,7 +52,7 @@ def apply_filters(df):
         c2 = cat_cols[1]
         multi_opts = sorted(df[c2].dropna().unique().tolist())
         selected_multi = st.sidebar.multiselect(
-            f"Filter {c2}", multi_opts, default=multi_opts[:5], key="multi_select"
+            f"Filter {c2}", multi_opts, default=[], key="multi_select"
         )
         if selected_multi:
             filtered_df = filtered_df[filtered_df[c2].isin(selected_multi)]
