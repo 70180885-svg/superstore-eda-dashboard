@@ -28,7 +28,16 @@ def plot_bar_chart(df, cat_col, num_col):
     clean_ax(ax, f"Bar Chart: Total {num_col} by {cat_col}", cat_col, f"Total {num_col}", rotate=35)
     fig.tight_layout()
     return fig
-
+pie_chart = plot_pie_chart
+bar_chart = plot_bar_chart
+line_chart = plot_line_chart
+area_chart = plot_area_chart
+histogram = plot_histogram
+scatter_plot = plot_scatter_plot
+box_plot = plot_box_plot
+heatmap = plot_heatmap
+count_plot = plot_count_plot
+violin_plot = plot_violin_plot
 def plot_line_chart(df, date_col, num_col):
     fig, ax = plt.subplots(figsize=(6, 4))
     temp = df.copy()
