@@ -8,7 +8,7 @@ st.set_page_config(page_title="SuperStore Sales EDA Dashboard", layout="wide")
 
 @st.cache_data
 def load_data():
-    df = pd.read_csv("SuperStoreOrders.csv", encoding="latin1")
+    df = pd.read_csv("SuperStoreOrders.csv", encoding="utf-8-sig")
     df = df.drop_duplicates()
     return df
 
